@@ -1,0 +1,13 @@
+
+.feature-bg{
+    background-color: #e5f4fe;
+}
+@font-face {
+    font-family: 'Popins-smbd';
+    src: url("../Popins/Poppins-SemiBold.ttf") format("truetype");
+}
+
+.Popins-smbd {
+    font-family: 'Popins-smbd' !important;
+   
+}

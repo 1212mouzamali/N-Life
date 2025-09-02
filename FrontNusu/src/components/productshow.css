@@ -1,0 +1,47 @@
+
+.offerEndBg{
+    background-image: url("../../public/assets/images/thumbs/offer.png");
+    background-repeat: no-repeat;
+
+}
+
+@media (max-width:800px) {
+    .offerEndBg{
+        font-size: 16px !important;
+    }
+}
+
+.date-color{
+    color: #F8C519;
+}
+
+.single-product-tab{
+    background-color: #e5f4fe;
+    display: flex;
+    justify-content: space-between;
+}
+
+.single-product-tab .nav-link{
+    color: black;
+    font-size: 18px;
+    font-family: Popins-md;
+    padding: 20px;
+}
+.single-product-tab .nav-link:active{
+    background-color: #0095F6;
+}
+.single-product-tab .nav-link:focus{
+     background-color: #0095F6;
+     color: white;
+}
+
+.show-product-img-col{
+    width: 40% !important;
+}
+
+@media (max-width:800px) {
+    .show-product-img-col{
+    width: 92% !important;
+    margin-bottom: 20px;
+}
+}

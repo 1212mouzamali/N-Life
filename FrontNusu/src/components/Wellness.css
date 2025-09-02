@@ -1,0 +1,63 @@
+.well-aq{
+    background-color: #E5E5E5;
+    
+}
+.well-aq:focus{
+   
+    box-shadow: none;
+}
+
+.well-aq::placeholder{
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.bg-color-light-blue{
+    background-color: #e5f4fe;
+   
+}
+
+.well-logo-round{
+    width: 60px;
+    height: 60px;
+  
+}
+
+
+.well-date-bg{
+    background-color: #F1F1F1;
+}
+
+
+.answers .nav-tabs .nav-link{
+    border: none !important;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+}
+
+.answers  .nav-link{
+    color: #231F20;
+    font-size: 17px;
+    font-weight: 500;
+   
+    
+}
+
+.answers .nav-tabs .nav-link.active{
+    color: #0095F6;
+
+}
+
+.bg-gray{
+    background-color: #e5e5e5;
+}
+
+.aq-circle {
+    width: 100px;
+    height: 100px;
+    background: #C4C4C4;
+    margin-left: 20px;
+}
+
+

@@ -1,0 +1,565 @@
+@font-face {
+    font-family: Inter;
+    src: url("../Popins/Inter-Regular.ttf") format("truetype");
+}
+
+.Inter-400 {
+    font-family: Inter !important;
+    font-weight: 400 !important;
+}
+
+.Inter-500 {
+    font-family: Inter;
+    font-weight: 400;
+}
+
+.Inter-600 {
+    font-family: Inter;
+    font-weight: 400;
+}
+
+.Inter-700 {
+    font-family: "Inter" !important;
+    font-weight: 700 !important;
+}
+
+.Inter-800 {
+    font-family: Inter;
+    font-weight: 400;
+}
+
+.sidebar-header img {
+    max-width: 100%;
+    height: auto;
+    padding-top: 10px;
+}
+
+.menu-item {
+    width: 100%;
+    text-align: left;
+    color: #495057;
+    padding: 12px 0 12px 8px;
+    gap: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+
+}
+
+.menu-item:hover {
+    background-color: rgba(35, 119, 252, 0.1);
+    color: #2377FC;
+}
+
+.menu-item.active {
+    background-color: rgba(35, 119, 252, 0.1);
+    color: #2377FC;
+
+}
+
+.dash-bg {
+    background-color: #1E293B;
+}
+
+.dash-bg ul li {
+    margin-top: 14px;
+    padding-left: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #C8D3E5;
+}
+
+.dash-bg ul li button {
+    color: #C8D3E5;
+}
+
+.dash-bg ul li i {
+    color: #94A3B8;
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+
+
+.iso {
+    color: #BDCFD3 !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    opacity: 0.5 !important;
+    margin-left: 10px !important;
+
+}
+
+.dash-icon-color {
+    color: #94A3B8;
+}
+
+.bg-each-compo {
+    background-color: #F2F7FB;
+}
+
+/* css of Dashboard main starts here */
+.hexagon-icon {   
+    color:  #92BCFF ;
+    opacity: 0.5;
+    margin-right: 8px;
+    font-size: 50px;
+
+}
+.dash-icon-manager{
+    position: relative;
+}
+.icon-position{
+position: absolute;
+top: 22px;
+right: 20px;
+color: #0095F6;
+}
+
+
+
+
+.amount {
+    font-Weight: 700;
+    font-Size: 22px;
+    color: #111111;
+
+}
+
+.faizan {
+    font-Weight: 700;
+    font-size: 14px;
+    color: #111111;
+}
+
+.admin {
+    font-Weight: 400;
+    font-size: 12px;
+    color: #95989D;
+}
+
+.dash-circle {
+    width: 44px !important;
+    height: 44px;
+    background: #EFF4F8;
+    margin-left: 20px;
+    border-radius: 20px;
+}
+
+.order-by-city-table-style thead tr th {
+    padding: 10px 10px 10px 0 !important;
+    font-weight: 700 !important;
+    color: #2B2B2B !important;
+    font-size: 14px !important;
+    
+
+}
+
+.table-body tr td {
+    font-weight: 400 !important;
+    font-size: 14px !important;
+    color: #111111;
+
+}
+
+.order-footer {
+    font-weight: 400;
+    font-size: 14px;
+    color: #7C818B;
+}
+
+/* css of Dashboard main ends here */
+/* css of dashboard order starts here */
+/* Force striping on even rows instead of odd */
+
+
+/* css of wellness hub starts here */
+.well-bg {
+    background-color: #0095F61A;
+}
+
+.well-bg ul li {
+    margin-top: 5px;
+    padding-left: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #161925;
+}
+
+.well-bg ul li button {
+    color: #161925;
+    font-size: 20px;
+}
+
+.well-bg ul li i {
+    color: #161925 !important;
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+.well-menu-item {
+    width: 100%;
+    text-align: left;
+    color: #161925;
+    padding: 12px 0 12px 8px;
+    gap: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+
+}
+
+.well-menu-item:hover {
+    background-color: rgba(35, 119, 252, 0.1);
+
+}
+
+.well-menu-item.active {
+    background-color: #0095F6;
+    color: #FFFFFF;
+
+}
+
+.well-menu-item.active,
+.well-menu-item.active i {
+    color: #FFFFFF !important;
+}
+
+/* css of wellness hub ends here */
+/* css of dashboard order ends here */
+/* css of dashboard order ends here */
+
+/* css of dashboard products starts here */
+.add-product-btn {
+    border: 1px solid #2377FC;
+    border-radius: 13px 13px 13px 13px;
+}
+
+/* Remove blue background when clicking */
+.product-accordion .accordion-button:not(.collapsed) {
+    background-color: transparent !important;
+}
+
+/* Remove focus outline */
+.product-accordion .accordion-button:focus {
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+.product-accordion .accordion-item {
+    margin-top: 20px;
+    border: none;
+}
+
+.product-accordion .accordion-button {
+    border: 2px solid #E2E8F0;
+    border-radius: 10px;
+}
+
+.cloud-icon {
+    border: 2.2px dashed #2377FC !important;
+    border-radius: 10px;
+
+}
+
+.varient-one {
+    display: grid;
+    grid-template-columns: 13rem 13rem;
+
+
+}
+
+.varient-one>div {
+    padding-left: 8px;
+
+}
+
+.variant-two {
+    display: grid;
+    grid-template-columns: 93px 93px 93px 93px;
+    gap: 7px;
+    padding-left: 10px;
+    margin-top: 10px;
+    margin-bottom: 12px;
+}
+
+.varient-two>div {
+    padding: 8px;
+
+}
+
+.variant-three {
+    display: grid;
+    grid-template-columns: 8.5rem 8.5rem 8.5rem;
+    gap: 10px;
+    padding-left: 10px;
+}
+
+.varient-three>div {
+    padding: 8px;
+
+}
+
+.upload__image-wrapper {
+    width: 214px;
+}
+
+.variant-col .form-group input {
+    text-align: center;
+    padding: 3px 6px;
+}
+
+.variant-col .form-group input::placeholder {
+    font-family: Inter !important;
+    font-weight: 400;
+    color: #111111;
+    font-size: 14px;
+}
+
+.variant-col .form-group label {
+    font-family: Inter !important;
+    font-weight: 700;
+    color: #111111;
+    font-size: 14px;
+}
+
+.color-11 {
+    color: #111111 !important;
+}
+
+/* css of dashboard products ends here */
+/* 
+css of dashboard brand starts here */
+.Brand-one {
+    display: grid;
+    grid-template-columns: 11vw 11vw 11vw 11vw 11vw;
+    gap: 16px;
+    padding-left: 10px;
+}
+
+.brand-save {
+
+    background-color: #2377FC;
+    color: white;
+}
+
+.brand-delete {
+    color: #E00000;
+    border: 1px solid #E00000;
+}
+
+.Brand-one input:active {
+    box-shadow: none !important;
+}
+
+/* css of dashboard brand ends here */
+/* css of category pages starts here */
+.category-img-div {
+    display: grid;
+    grid-template-columns: 125px 125px 125px 125px 125px 125px 125px 125px 125px;
+    gap: 10px;
+    padding-top: 10px;
+    padding-bottom: 15px;
+}
+
+.category-img {
+    background-color: #0095F61A;
+    opacity: .9;
+    padding: 60px;
+    border-radius: 5px;
+
+}
+.banner2-img-div {
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    gap: 10px;
+    padding-top: 10px;
+    padding-bottom: 15px;
+}
+.banner4-img-div {
+    display: grid;
+    grid-template-columns: 16% 16% 16% 16% 16% 16%;
+    gap: 10px;
+    padding-top: 10px;
+    padding-bottom: 15px;
+}
+/* .BannerOne-img-div {
+    display: grid;
+    grid-template-columns: 600px 600px;
+    grid-template-rows: 400px ;
+    gap: 10px;
+    padding-top: 10px;
+    padding-bottom: 15px;
+
+} */
+ .BannerOne-img-div {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 10px;
+  height: 500px;
+  padding-top: 10px;
+ 
+  grid-template-areas:
+    "left top top"
+    "left bottom1 bottom2";
+}
+
+.BannerOne-img-div > div:nth-child(1) { grid-area: left; }
+.BannerOne-img-div > div:nth-child(2) { grid-area: top; }
+.BannerOne-img-div > div:nth-child(3) { grid-area: bottom1; }
+.BannerOne-img-div > div:nth-child(4) { grid-area: bottom2; }
+
+.BannerOne-img-div > div {
+  background-color: #D9D9D9;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.banner-img {
+    background-color: #D9D9D9;
+    width: 100%;
+    border-radius: 5px;
+}
+
+.banner2-wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+}
+
+.banner2-img {
+    width: 100%;
+    height: 150px;
+    /* Or your desired height */
+    background-color: #E6E6E6;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.banner1-wrapper {
+    width: 100%;
+    height: 100%;
+    display: grid;
+    place-items: center; /* Centers both horizontally and vertically */
+}
+.banner2-item {
+    margin-top: 10px;
+    text-align: center;
+}
+
+.banner2-item img {
+    max-width: 100%;
+    height: auto;
+}
+.new-page-btn{
+   border: 1px solid #2377FC;
+   border-radius: 10px;
+   padding: 10px;
+   color: #2377FC;
+}
+.combo-uni{
+    background-color: #0095F60D;
+    opacity: .5;
+}
+/* css of category pages ends here */
+.image-preview-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.image-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.img-thumbnail {
+  max-width: 100px;
+  max-height: 100px;
+  object-fit: contain;
+}
+
+
+
+
+
+/* Reduce col-9 width (default is ~75%) */
+.custom-col-9 {
+   width: 69% !important;
+    margin-right: 16px;/* Ensure it doesn't exceed 70% */
+}
+
+/* Reduce col-3 width (default is ~25%) */
+.custom-col-3 {
+   width: 28% !important; /* Override Bootstrap's default 25% */
+  
+}
+.custom-col-2{
+    width: 19% !important;
+}
+.product-col{
+    width: 98% !important;
+}
+.delete{
+    background-color: #E00000;
+    padding: 6px 14px;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+}
+.view{
+    background-color: #2377FC;
+    padding: 6px 14px;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+}
+.reply{
+    background-color: #00A86B;
+    padding: 6px 14px;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+}
+.pending-reply{
+    background-color: #FFA500;
+    padding: 4px 10px;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+.answered{
+    background-color: #00A86B;
+    padding: 4px 10px;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+/* Add gap between columns */
+
+.remove{
+    background-color: #E00000;
+    padding: 3px 7px;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+    margin-left: 2px;
+}
+.update{
+    background-color: #2377FC;
+    padding: 3px 7px;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+}

@@ -1,0 +1,592 @@
+@font-face {
+    font-family: 'Popins';
+    src: url('../Popins/Poppins-Regular.ttf');
+}
+
+@font-face {
+    font-family: 'DMsans';
+    src: url('../Popins/DMSans-Regular.ttf');
+}
+
+
+.faqcart {
+    font-family: 'Popins';
+    font-weight: 600;
+    font-size: 48px;
+    color: white;
+}
+
+.faqpara {
+    font-family: 'Popins';
+    font-weight: 400;
+    font-size: 16px;
+    color: white;
+}
+
+.faq-h {
+    font-family: 'Popins';
+    font-weight: 600;
+    font-size: 40px;
+    color: #151B23;
+}
+
+.faq-secondh {
+    font-family: 'Popins';
+    font-weight: 600;
+    font-size: 28px;
+    color: #161B20;
+}
+
+.faq-shopbtn {
+    font-family: 'Popins';
+    font-weight: 500;
+    font-size: 16px;
+    color: white;
+    background-color: #0095F6;
+
+}
+
+.faq-shopbtn:hover {
+    color: white;
+}
+
+.faq-col-bg {
+    background-color: #fafafa;
+}
+
+
+
+/* CSS of PrivacyPolicy component starts here */
+/* CSS of PrivacyPolicy component starts here */
+/* CSS of PrivacyPolicy component starts here */
+.privacylists {
+    list-style-type: disc !important;
+    padding-left: 2.5rem !important;
+    color: #121535;
+    font-family: "Popins";
+    font-weight: 400;
+}
+
+.privacy-p {
+    color: #121535;
+    font-family: "Popins";
+    font-weight: 400;
+}
+
+.privacy-h {
+    font-family: 'Popins';
+    font-weight: 600;
+    font-size: 32px;
+    color: #161B20;
+}
+
+.privacy-lable {
+    font-family: 'Popins';
+    font-weight: 400;
+    font-size: 16px;
+    color: #121535;
+}
+
+.privacy-padding {
+    padding: 32px 0 32px 32px;
+}
+
+@media (max-width: 700px) {
+    .privacy-padding {
+        padding: 16px 16px 16px 16px;
+    }
+}
+
+/* CSS of PrivacyPolicy component ends here */
+/* CSS of PrivacyPolicy component ends here */
+/* css of login, sign up, forgot password starts here */
+/* css of login, sign up, forgot password starts here */
+.register-h {
+    font-family: 'Popins';
+    font-weight: 600;
+    font-size: 24px;
+    color: #202020;
+}
+
+.eye-icon {
+    position: absolute;
+    left: 375px;
+    bottom: 8px;
+}
+
+@media (max-width: 700px) {
+    .eye-icon {
+        left: 320px;
+    }
+
+}
+
+.reg-input input {
+    height: 55px;
+}
+
+.reg-phinput input {
+    height: 45px;
+}
+
+.ingredients {
+    font-size: 14px;
+    font-weight: bold;
+    color: black;
+    padding-top: 5px;
+}
+
+/* css of login, sign up, forgot password starts here */
+/* css of login, sign up, forgot password ends here */
+
+
+/* css of account page starts here */
+
+
+.label-star::after {
+    content: "*";
+    color: red;
+}
+
+.pofile-label {
+    font-family: 'Popins';
+    font-weight: 400;
+    font-size: 15px;
+    color: #1A1A1A;
+}
+
+/* css of checkout page starts here */
+.checkout-h1 {
+    font-family: 'Popins';
+    font-weight: 600;
+    font-size: 32px;
+    color: #161B20;
+}
+
+.checkout-h2 {
+    font-family: 'Popins';
+    font-weight: 600;
+    font-size: 20px;
+    color: #161B20;
+}
+
+.checkout-p {
+    font-family: 'Popins';
+    font-weight: 400;
+    font-size: 16px;
+    color: #161B20;
+}
+
+.checkout-input::placeholder {
+    font-family: 'DMsans';
+    font-weight: 400;
+    font-size: 14px;
+    color: #818EA1;
+}
+
+.checkout-ship-address {
+    font-family: 'DMsans';
+    font-weight: 700;
+    font-size: 14px;
+    color: #818EA1;
+    letter-spacing: 1px;
+}
+
+.checkout-sent-news {
+    font-family: 'DMsans';
+    font-weight: 400;
+    font-size: 14px;
+    color: #818EA1;
+    letter-spacing: .6px;
+}
+
+.checkout-last-line {
+    font-family: 'Popins';
+    font-weight: 400;
+    font-size: 14px;
+    color: #818EA1;
+
+}
+
+.PhoneInputInput {
+    border: none;
+}
+
+/* css of checkout page ends here */
+
+
+/* css of Askquestion starts here */
+.askqbtn {
+    font-family: 'Popins';
+    font-weight: 500;
+    font-size: 16px;
+    color: white;
+}
+
+/* css of Askquestion ends here */
+
+/* css of shop by category starts here */
+.category-gray {
+    width: 100%;
+    height: 210px;
+    /* Or your desired height */
+    background-color: #E6E6E6;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.category-main-image {
+    height: 120px;
+    width: 100%;
+
+}
+.brand-main-image {
+    height: 120px;
+    width: 100%;
+
+}
+.brand-gray {
+    width: 100%;
+    height: 120px;
+    /* Or your desired height */
+    background-color: #E6E6E6;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+
+.firsthomebanner {
+    width: 100%;
+    height: 400px;
+    background-color: #E6E6E6;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.secondhomebanner {
+    width: 100%;
+    height: 190px;
+    background-color: #E6E6E6;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.homebanner {
+    width: 100%;
+    height: 190px;
+    background-color: #E6E6E6;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.brand-grid {
+    display: grid;
+    grid-template-columns: 256px 256px 256px 256px 256px;
+    gap: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+@media (max-width:700px) {
+    .brand-grid {
+        display: grid;
+        grid-template-columns: 46vw 46vw;
+        gap: 10px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        place-items: center;
+        margin-left: auto;
+    }
+}
+
+/* css of shop by category ends here */
+
+
+
+
+/* Banner Container */
+.home-banner-container {
+    width: 100%;
+    overflow: hidden;
+}
+
+.banner-row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+
+/* Common Banner Styles */
+
+
+.banner-img {
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+
+}
+
+
+
+/* Left Banner Column */
+.left-banner-col {
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+.firsthomebanner {
+    height: 600px;
+    /* Adjust based on your needs */
+}
+
+/* Right Banners Column */
+.right-banners-col {
+    padding-right: 15px;
+    padding-left: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.secondhomebanner {
+    height: 380px;
+    margin-bottom: 20px;
+
+}
+
+.bottom-right-row {
+    flex: 1;
+}
+
+.homebanner {
+    height: 200px;
+    /* 40% of left banner height */
+}
+
+/* Empty State */
+.empty-banner {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5f5f5;
+    border: 1px dashed #ddd;
+    color: #888;
+    font-size: 16px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+    .firsthomebanner {
+        height: 400px;
+        margin-bottom: 20px;
+    }
+
+    .secondhomebanner {
+        height: 250px;
+    }
+
+    .homebanner {
+        height: 150px;
+    }
+
+    .left-banner-col,
+    .right-banners-col {
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+}
+
+.abovedeal-gray {
+    background-color: #f0f0f0;
+    height: 200px;
+    /* Adjust as needed */
+    width: 100%;
+}
+
+.img-fluid {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+
+/* Happ custome portion starts here
+Happ custome portion starts here */
+.customer-watch-live {
+    background-color: #101010;
+    color: white;
+    opacity: 0.7;
+}
+
+.happy-cutomer-bg {
+    background: linear-gradient(to bottom, #00000000, #0C0C0C);
+}
+
+@media (max-width: 700px) {
+    .happy-cutomer-h {
+        font-size: 22px !important;
+    }
+
+}
+
+.combo-whatsapp-btn {
+    font-family: 'Popins';
+    font-weight: 500;
+    font-size: 16px;
+    color: #0095F6;
+
+    border-radius: 5px;
+    border: 2px solid #0095F6;
+
+}
+
+/* Happ custome portion ends here
+
+
+Happ custome portion ends here */
+
+
+.seal-red {
+    color: #ED0006;
+}
+
+
+
+.weak-gray-1 {
+    width: 100%;
+    height: 576px;
+    background-color: #E6E6E6;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.weak-gray-1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.weak-gray-2 {
+    width: 100%;
+    height: 250px;
+    background-color: #E6E6E6;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.weak-gray-2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+@media (max-width: 700px) {
+    .weak-gray-1 {
+        height: 320px;
+    }
+
+    .weak-gray-2 {
+        height: 158px;
+    }
+
+}
+
+
+
+
+/* Nutrition Facts Table Styles */
+.nutrition-facts-table {
+    border: none !important;
+    font-size: 11px;
+    color: black;
+}
+
+.nutrition-facts-table p {
+    color: black;
+}
+
+.nutrition-facts-table tr {
+    border-bottom: 1px solid #eee;
+
+
+}
+
+.nufacts-borderbm {
+    border-bottom: 3px solid #939393;
+}
+
+
+
+.nutrition-facts-table td:last-child {
+    border-right: none;
+}
+
+.nutrition-facts-table td {
+    padding-top: 5px;
+    padding-bottom: 5px;
+
+}
+
+/* Special row styling */
+
+
+
+/* Header styles */
+.nutrition-facts-table .head {
+    font-weight: bold;
+    font-size: 14px;
+
+}
+
+.bg-lightblue {
+    background-color: #f2faff;
+    border: 1px solid #0095F6;
+}
+
+.nutrition-facts-table .small {
+    font-size: 13px;
+    color: black;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+/* Daily Value row styling */
+.nutrition-facts-table .daily-value {
+    font-weight: bold;
+    width: 40%;
+
+}
+
+.daily-value {
+    color: black;
+
+}
+
+.uni-prod-whorder {
+    border: 2px solid #0095F6;
+}
+
+@media (min-width: 701px) {
+    .w-about-col {
+        width: 47%;
+    }
+}
+
+
+.lt-news-h{
+    font-size: 36px;
+}
+
+@media (max-width: 600px) {
+    .lt-news-h {
+        font-size: 23px;
+    }
+}
+
+.above-deal-main{
+    height: 183px;
+}

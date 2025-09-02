@@ -1,0 +1,32 @@
+/* ================================= Pagination Css Start =========================== */
+.pagination {
+    margin-block-start: 64px;
+    @include lg-screen {
+        margin-block-start: 48px;
+    }
+    @include md-screen {
+        margin-block-start: 40px;
+    }
+    @include sm-screen {
+        margin-block-start: 32px;
+    }
+    .page-item {
+        &.active {
+            .page-link {
+                background-color: #0095F6 !important;
+              
+                color: hsl(var(--white)) !important;
+            }
+        }
+        .page-link {
+            box-shadow: none !important;   
+            &:hover, &:active, &:focus {
+                color: #0095F6 !important;
+                background-color: #b6ddf7 !important;
+                border-color: gray !important;
+                
+            }
+        }
+    }
+}
+/* ================================= Pagination Css End =========================== */

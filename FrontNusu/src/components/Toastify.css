@@ -1,0 +1,28 @@
+/* src/components/Toastify/Toastify.css */
+/* Blue Toast */
+
+
+.blue-toast {
+ 
+    color: #2377FC !important;
+}
+
+.blue-toast .Toastify__toast-icon {
+    color: #2377FC !important;
+}
+
+.blue-toast .Toastify__progress-bar {
+    background: #2377FC!important;
+}
+
+/* Red Error Toast */
+.red-toast {
+    background: #e74c3c !important;
+    color: white !important;
+}
+
+/* Custom icon styling */
+.Toastify__toast-icon .ph {
+    font-size: 20px;
+    margin-right: 8px;
+}

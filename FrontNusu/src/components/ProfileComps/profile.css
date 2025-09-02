@@ -1,0 +1,129 @@
+.border-blue {
+  border: 1px solid #0095F6;
+}
+
+
+
+.bg-colorlightblue {
+  background-color: #41b0f8;
+}
+
+.bg-colory {
+  background-color: #F8C519;
+}
+
+.colory {
+  color: #F8C519;
+}
+
+.ls-pts {
+  letter-spacing: 1.3px;
+}
+
+.bg-color-bl {
+  background-color: #161925;
+}
+
+.bg-color-lightbl {
+  background-color: #50535c;
+}
+
+.hello-20 {
+  font-size: 20px;
+}
+
+.faizaan-36 {
+  font-size: 36px;
+}
+
+.twenty-percent {
+  font-size: 20px;
+}
+
+@media (max-width: 600px) {
+  .hello-20 {
+    font-size: 20px;
+  }
+
+  .mbl-18 {
+    font-size: 18px;
+  }
+
+  .twenty-percent {
+    font-size: 16px;
+  }
+
+  .faizaan-36 {
+    font-size: 26px;
+  }
+
+}
+.account-form input {
+  height: 56px;
+}
+
+.profile-menu-item {
+  width: 100%;
+  text-align: left;
+  color: #161925;
+  padding: 5px 0 12px 8px;
+  gap: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+}
+
+
+
+.profile-menu-item.active{
+  background-color: #0095F6;
+   color: #FFFFFF;
+
+}
+
+
+
+.profile-bg ul li {
+    margin-top: 5px;
+    padding-left: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #161925;
+}
+
+.profile-bg ul li button {
+    color: #161925;
+    font-size: 20px;
+}
+
+.profile-bg ul li i {
+    color: #161925 !important;
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+.profile-menu-item.active,
+.profile-menu-item.active i {
+    color: #FFFFFF !important;
+}
+
+
+
+
+
+
+/* ======================= Common Table Css Start ======================= */
+
+
+
+.table tr th, .table tr td {
+   
+    vertical-align: middle;
+}
+table tr th {
+  
+    padding: 32px;
+}
+.w-49{
+  width: 49% !important;
+}

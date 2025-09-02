@@ -1,0 +1,24 @@
+
+
+.color-lightbl{
+  color: #333333;
+}
+
+.contact-height{
+  height: 470px;
+}
+
+.contact-input-hieght .form-control {
+
+  height: 56px;
+}
+.contact-input-hieght  .form-select{
+
+  height: 56px;
+}
+
+.pasrecover-eyeicon{
+  top: 20%;
+  right: 15px;
+ 
+}

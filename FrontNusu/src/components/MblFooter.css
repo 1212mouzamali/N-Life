@@ -1,0 +1,50 @@
+.mb {
+  display: none; /* Hide by default on all screens */
+}
+
+@media (max-width: 900px) {
+  .mb {
+    display: block; /* Show only on mobile */
+    position: fixed; /* Fix position relative to viewport */
+    bottom: 0;      /* Stick to bottom */
+    left: 0;        /* Align to left edge */
+    width: 100%;    /* Full width */
+    z-index: 10;  /* Ensure it stays above other content */
+    background: #fff; /* Optional: Add background color */
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.1); /* Optional: Add shadow */
+    padding: 10px;  /* Optional: Add padding */
+    text-align: center; /* Optional: Center content */
+  }
+}
+
+.fs-32{
+    font-size: 32px !important; /* Set font size to 32px */
+}
+
+
+
+.scroll-to-top {
+  bottom: 125px !important;
+  right: 30px !important;
+}
+
+.white-dropdown-icon {
+  appearance: none;
+  background-image: url('data:image/svg+xml;utf8,<svg fill=\'white\' height=\'24\' viewBox=\'0 0 24 24\' width=\'24\' xmlns=\'http://www.w3.org/2000/svg\'><path d=\'M7 10l5 5 5-5z\'/></svg>');
+  background-repeat: no-repeat;
+  background-position: left 0.5rem right;
+  background-size: 1.5rem;
+ 
+
+
+
+
+}
+
+
+
+
+.mbl-cart{
+  bottom: 57px ;
+  left: 23px;
+}

@@ -1,0 +1,62 @@
+// Plugin CSS
+@import "~animate.css";
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+@import 'select2/dist/css/select2.min.css';
+@import "/public/assets/sass/main.scss";
+
+
+
+/* src/index.css */
+
+
+
+.suggestions-dropdown {
+  right: 0;
+  left: auto;
+}
+
+/* Add any other RTL overrides as needed */
+
+.w-fluid{
+  width: 92% !important;
+}
+
+@media ((max-width: 768px)) {
+  .w-fluid {
+    width: unset !important;
+  }
+  
+}
+
+
+
+
+
+/* Add this if you're using any RTL-aware components */
+
+
+
+/* Add to HeaderOne.css */
+.suggestions-dropdown {
+  max-height: 300px;
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+.suggestion-item {
+  border-bottom: 1px solid #eee;
+  transition: background-color 0.2s;
+}
+
+.suggestion-item:last-child {
+  border-bottom: none;
+}
+
+.suggestion-item:hover {
+  background-color: #f8f9fa;
+}
+
+.ls-1{
+  letter-spacing: 0.3px;
+}
